@@ -54,6 +54,7 @@ nav {
     background-color: lightgray;
 }
 
+
 .header {
     display: grid;
     grid-template-rows: auto auto;
@@ -146,6 +147,12 @@ button {
     grid-template-rows: 90% 10%;
 }
 
+.your-projects{
+    font-size: 24px;
+    margin: 20px 20px 0px 20px;
+    
+}
+
 .project-grid {
     display: inline-grid;
     grid-template-columns: repeat(2, 1fr);
@@ -154,25 +161,82 @@ button {
 
 
 .project-card {
-    background-color: white;;
-    text-align: center;
+    background-color: white;
     font-family: sans-serif;
-    font-size: 1.5rem;
+    border-radius: 10px;
     margin: 12px;
     padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-left: 16px solid rgb(210, 210, 67);
+}
+
+.project-name{
+   padding: 20px;
+}
+
+.card-options{
+    display: flex;
+    justify-content: end;
+}
+
+.card-options img{
+    filter: brightness(0) invert(0);
+    width: 25px;
+    height: auto;
+    padding: 10px;
 }
 
 .announcement-section {
     display: grid;
+    grid-template-rows: 1fr 1fr;
     padding: 12px;
 }
 
-.announcements {
+.announcement-lists {
+    background-color: white;
+    border-radius: 5px;
     display: grid;
-    background-color: rgb(205, 125, 49);
+    align-items: center;
+    padding-left: 40px;
+
 }
 
-.trending {
-    display: grid;
-    background-color: rgb(205, 125, 49);
+.announcement-lists hr {
+    border: none; 
+    height: 2px; 
+    background-color: #333; 
+    width: 90%;
+    margin-right: 50px;
 }
+
+.announcement-lists p {
+    font-weight: normal;
+    font-size: 16px;
+
+}
+
+
+
+.trending-lists {
+    background-color: white;
+    border-radius: 5px;
+    display: grid;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.trending-lists img {
+    width: 40px; 
+    height: auto; 
+    filter: brightness(0) invert(0);
+}
+
+.trending-lists p {
+    margin-left: 10px;
+    font-weight: normal;
+}
+
+
+
